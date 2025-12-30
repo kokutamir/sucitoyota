@@ -1,0 +1,22 @@
+.footer {
+  background: linear-gradient(90deg, #5a0000, #8b0000);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer .social-links {
+  margin-top: 10px;
+}
+
+.footer .social-links a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer .social-links a:hover {
+  color: black;
+  text-decoration: underline;
+}
